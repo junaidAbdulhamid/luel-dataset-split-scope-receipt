@@ -1,0 +1,19 @@
+{
+  "manifest":[
+    {"asset":"clip-a","revision":"v1","family":"session-a","active":true,"purposes":["train","eval"]},
+    {"asset":"clip-b","revision":"v1","family":"session-b","active":true,"purposes":["train","eval"]},
+    {"asset":"clip-c","revision":"v2","family":"session-b","active":true,"purposes":["train","eval"]},
+    {"asset":"clip-d","revision":"v1","family":"session-d","active":true,"purposes":["train"]},
+    {"asset":"clip-e","revision":"v2","family":"session-e","active":true,"purposes":["eval"]},
+    {"asset":"clip-f","revision":"v1","family":"session-f","active":false,"purposes":["train","eval"]}
+  ],
+  "plan":[
+    {"asset":"clip-a","revision":"v1","purpose":"train"},
+    {"asset":"clip-b","revision":"v1","purpose":"train"},
+    {"asset":"clip-c","revision":"v2","purpose":"eval"},
+    {"asset":"clip-d","revision":"v1","purpose":"eval"},
+    {"asset":"clip-e","revision":"v1","purpose":"eval"},
+    {"asset":"clip-f","revision":"v1","purpose":"train"},
+    {"asset":"clip-g","revision":"v1","purpose":"eval"}
+  ]
+}
